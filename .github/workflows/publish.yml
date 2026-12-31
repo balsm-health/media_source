@@ -88,7 +88,7 @@ jobs:
       # Writes the pub.dev OIDC credentials to the shared pub config, which
       # flutter pub reads.
       - name: Configure pub.dev credentials
-        uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b # v1.8.2
+        uses: dart-lang/setup-dart@cee4e449d4fea02e63936d7de06aebedcd436e91 # v1.9.0
 
       # Resolves dependencies but runs no package code.
       - name: Publish
